@@ -24,6 +24,8 @@ Here, I will build my own projects from scratch, explore new ideas, and develop 
 
 🆕 New Projects
 
+This is a new journey.
+
 New AI Agent projects will be added here as I create them.
 
 ⸻
